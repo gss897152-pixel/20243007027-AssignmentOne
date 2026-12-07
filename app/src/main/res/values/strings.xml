@@ -11,4 +11,10 @@
     <string name="support_clicked">Support clicked</string>
     <string name="detail_placeholder_title">This is a title</string>
     <string name="detail_placeholder_content">This is content</string>
+    <string-array name="string_array_topics">
+        <item>@string/facilities</item>
+        <item>@string/events</item>
+        <item>@string/clubs</item>
+        <item>@string/support</item>
+    </string-array>
 </resources>
