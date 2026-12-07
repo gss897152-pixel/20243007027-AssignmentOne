@@ -21,6 +21,7 @@ public class MainActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_main);
+        // Keep content clear of the system bars in either orientation.
         WindowCompat.getInsetsController(getWindow(), getWindow().getDecorView())
                 .setAppearanceLightStatusBars(true);
         WindowCompat.getInsetsController(getWindow(), getWindow().getDecorView())
@@ -32,6 +33,7 @@ public class MainActivity extends AppCompatActivity {
         });
     }
 
+    // Topic indices follow the order of the supplied arrays.
     public void openFacilities(View view) {
         Toast.makeText(this, R.string.facilities_clicked, Toast.LENGTH_SHORT).show();
         Intent intent = new Intent(this, DetailActivity.class);

@@ -63,32 +63,15 @@
                 android:layout_height="0dp"
                 android:layout_weight="1" />
 
-            <LinearLayout
+            <ImageButton
+                android:id="@+id/button_facilities"
+                android:onClick="openFacilities"
+                style="@style/MenuImageButton"
                 android:layout_width="match_parent"
                 android:layout_height="0dp"
                 android:layout_weight="6"
-                android:orientation="horizontal">
-
-                <Space
-                    android:layout_width="0dp"
-                    android:layout_height="match_parent"
-                    android:layout_weight="1" />
-
-                <ImageButton
-                    android:id="@+id/button_facilities"
-                    android:onClick="openFacilities"
-                    style="@style/MenuImageButton"
-                    android:layout_width="0dp"
-                    android:layout_height="match_parent"
-                    android:layout_weight="8"
-                    android:contentDescription="@string/facilities"
-                    android:src="@drawable/img_btn_facilities" />
-
-                <Space
-                    android:layout_width="0dp"
-                    android:layout_height="match_parent"
-                    android:layout_weight="1" />
-            </LinearLayout>
+                android:contentDescription="@string/facilities"
+                android:src="@drawable/img_btn_facilities" />
 
             <TextView
                 style="@style/MenuLabel"
@@ -114,32 +97,15 @@
                 android:layout_height="0dp"
                 android:layout_weight="1" />
 
-            <LinearLayout
+            <ImageButton
+                android:id="@+id/button_events"
+                android:onClick="openEvents"
+                style="@style/MenuImageButton"
                 android:layout_width="match_parent"
                 android:layout_height="0dp"
                 android:layout_weight="6"
-                android:orientation="horizontal">
-
-                <Space
-                    android:layout_width="0dp"
-                    android:layout_height="match_parent"
-                    android:layout_weight="1" />
-
-                <ImageButton
-                    android:id="@+id/button_events"
-                    android:onClick="openEvents"
-                    style="@style/MenuImageButton"
-                    android:layout_width="0dp"
-                    android:layout_height="match_parent"
-                    android:layout_weight="8"
-                    android:contentDescription="@string/events"
-                    android:src="@drawable/img_btn_events" />
-
-                <Space
-                    android:layout_width="0dp"
-                    android:layout_height="match_parent"
-                    android:layout_weight="1" />
-            </LinearLayout>
+                android:contentDescription="@string/events"
+                android:src="@drawable/img_btn_events" />
 
             <TextView
                 style="@style/MenuLabel"
@@ -165,32 +131,15 @@
                 android:layout_height="0dp"
                 android:layout_weight="1" />
 
-            <LinearLayout
+            <ImageButton
+                android:id="@+id/button_clubs"
+                android:onClick="openClubs"
+                style="@style/MenuImageButton"
                 android:layout_width="match_parent"
                 android:layout_height="0dp"
                 android:layout_weight="6"
-                android:orientation="horizontal">
-
-                <Space
-                    android:layout_width="0dp"
-                    android:layout_height="match_parent"
-                    android:layout_weight="1" />
-
-                <ImageButton
-                    android:id="@+id/button_clubs"
-                    android:onClick="openClubs"
-                    style="@style/MenuImageButton"
-                    android:layout_width="0dp"
-                    android:layout_height="match_parent"
-                    android:layout_weight="8"
-                    android:contentDescription="@string/clubs"
-                    android:src="@drawable/img_btn_clubs" />
-
-                <Space
-                    android:layout_width="0dp"
-                    android:layout_height="match_parent"
-                    android:layout_weight="1" />
-            </LinearLayout>
+                android:contentDescription="@string/clubs"
+                android:src="@drawable/img_btn_clubs" />
 
             <TextView
                 style="@style/MenuLabel"
@@ -216,32 +165,15 @@
                 android:layout_height="0dp"
                 android:layout_weight="1" />
 
-            <LinearLayout
+            <ImageButton
+                android:id="@+id/button_support"
+                android:onClick="openSupport"
+                style="@style/MenuImageButton"
                 android:layout_width="match_parent"
                 android:layout_height="0dp"
                 android:layout_weight="6"
-                android:orientation="horizontal">
-
-                <Space
-                    android:layout_width="0dp"
-                    android:layout_height="match_parent"
-                    android:layout_weight="1" />
-
-                <ImageButton
-                    android:id="@+id/button_support"
-                    android:onClick="openSupport"
-                    style="@style/MenuImageButton"
-                    android:layout_width="0dp"
-                    android:layout_height="match_parent"
-                    android:layout_weight="8"
-                    android:contentDescription="@string/support"
-                    android:src="@drawable/img_btn_support" />
-
-                <Space
-                    android:layout_width="0dp"
-                    android:layout_height="match_parent"
-                    android:layout_weight="1" />
-            </LinearLayout>
+                android:contentDescription="@string/support"
+                android:src="@drawable/img_btn_support" />
 
             <TextView
                 style="@style/MenuLabel"
