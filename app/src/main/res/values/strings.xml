@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">AssignmentOne</string>
+    <string name="app_name">CampusLife</string>
     <string name="welcome_title">Welcome to CampusLife - Your Pocket Guide to University of Waikato</string>
     <string name="facilities">Facilities</string>
     <string name="events">Events</string>

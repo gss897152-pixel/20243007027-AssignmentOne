@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <style name="MenuImageButton" parent="Widget.AppCompat.ImageButton">
-        <item name="android:background">@color/menu_button_background</item>
+        <item name="android:background">@drawable/button_selector</item>
         <item name="android:backgroundTint">@null</item>
         <item name="android:scaleType">fitCenter</item>
     </style>
@@ -9,6 +9,6 @@
     <style name="MenuLabel">
         <item name="android:gravity">center</item>
         <item name="android:textAppearance">?android:attr/textAppearanceSmall</item>
-        <item name="android:textColor">@color/menu_text</item>
+        <item name="android:textColor">@color/color_text_light</item>
     </style>
 </resources>
